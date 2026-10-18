@@ -12,6 +12,8 @@
   overview do GitHub.
 - Tema padrão: escuro. Quem já escolheu um tema mantém a escolha.
 - Habilidades: só entra tecnologia que faça sentido no grupo e que o dono realmente usa.
+- Logo: GVN "Lasso Dial V", escolhida entre vários conceitos; as marcas dos projetos seguem o jargão de
+  marcas de gado (sem tradução).
 
 ## Linha do tempo
 
@@ -24,6 +26,8 @@
 | out/2026 | Projetos atualizados: SENAI aponta para `TCC` e entra o Developer Black Box |
 | out/2026 | Habilidades do Black Box, Docker e remoção dos travessões |
 | out/2026 | Redesign "western moderno" (Ranch Noir), tema escuro como padrão, novos favicon e og-image |
+| out/2026 | Marcas de ferro com marcação a fogo, luz do dia, divisores com estrela e nome no topo |
+| out/2026 | Logo GVN "Lasso Dial V" no topo, rodapé, favicon e imagem de compartilhamento |
 | out/2026 | Git flow com `main` e `develop` protegidas; README, `PROJECT_STATUS.md`, grafo e esta wiki atualizados |
 
 ## Bugs já corrigidos (para não repetir)
@@ -37,6 +41,7 @@
 
 ## Pendências conhecidas
 
+- Busca de anterioridade no INPI e consulta a um agente de propriedade industrial antes de registrar a logo.
 - Trocar `assets/img/profile.jpg` por uma foto mais profissional (layout já preparado, sem mexer em código).
 - Revisar o card do Ultralino conforme o robô evoluir.
 - Confirmar a previsão de formatura (fim de 2026) perto da data.

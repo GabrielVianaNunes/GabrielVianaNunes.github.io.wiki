@@ -19,6 +19,25 @@ All effects respect `prefers-reduced-motion` and were designed not to get in the
   translated by `i18n`.
 - **Touch feedback**: `:active` workaround and a slight scale reduction on buttons and cards.
 
+## Iron brand marks (`scroll-effects.js`)
+
+When a mark (projects, header and footer logo) enters the screen, it is "branded with fire" using GSAP:
+
+1. The iron strikes: the mark starts enlarged (1.5x) and settles in under 0.2 s, with a small jolt.
+2. The mark is born white-hot, with a strong orange glow around it.
+3. It cools to orange and then to brass in about 2 seconds.
+4. It leaves a scorch on the card, like burnt leather (softer in the light theme).
+5. Eight embers rise and fade.
+
+Hovering over the mark repeats the branding. The header logo burns as soon as the page opens. With
+`prefers-reduced-motion` the mark appears static.
+
+## Daylight (`daylight.js`)
+
+A fixed layer behind the content draws a radial glow that follows the scroll: dawn at the top (light, on the
+left and at the bottom), noon in the middle (high) and dusk at the end (rust, on the right and at the bottom). The intensity is
+lower in the light theme. With `prefers-reduced-motion` the glow stays still.
+
 ## Theme (`theme.js`)
 
 - Light/dark switch with a circular animation from the click point (View Transitions API), with a no-animation fallback.

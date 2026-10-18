@@ -21,9 +21,10 @@ assets/
     i18n.js                traducciones PT/EN/DE/ES y selector de idioma
     main.js                menú móvil y resaltado del enlace activo
     scroll-effects.js      efectos de desplazamiento (GSAP/ScrollTrigger)
+    daylight.js            luz del día: brillo de fondo que acompaña el desplazamiento
     interactive-effects.js botones magnéticos, terminal del Hero, feedback táctil
   cv/                      currículum en PDF
-  img/                     foto de perfil, favicon e imagen Open Graph
+  img/                     foto de perfil, logo, favicon (svg y png) e imagen Open Graph
 docs/superpowers/          specs y planes de cada reforma del sitio
 graphify-out/              grafo de conocimiento del proyecto
 ```
@@ -35,8 +36,9 @@ graphify-out/              grafo de conocimiento del proyecto
 | `theme.js` | Aplica `data-theme` en el `<html>`, guarda la elección en `site-theme`, anima el cambio con View Transitions cuando está disponible |
 | `i18n.js` | Diccionario de las claves por idioma, aplica `data-i18n`, detecta el idioma del navegador, guarda la elección en `site-lang` |
 | `main.js` | Abre y cierra el menú móvil con animación y marca el enlace de la sección visible |
-| `scroll-effects.js` | Barra de progreso, parallax de fondo, cascada de revelación, dibujo de la línea de tiempo, parallax de las tarjetas |
+| `scroll-effects.js` | Barra de progreso, parallax de fondo, cascada de revelación, dibujo de la línea de tiempo, parallax de las tarjetas, marcado a fuego de las marcas de hierro |
 | `interactive-effects.js` | Botones magnéticos, terminal que escribe en el Hero, workaround de `:active` en pantallas táctiles |
+| `daylight.js` | Capa fija con un brillo radial que va del amanecer al atardecer según el desplazamiento |
 
 ## Mapa del proyecto
 

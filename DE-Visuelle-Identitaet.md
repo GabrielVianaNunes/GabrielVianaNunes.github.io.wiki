@@ -43,8 +43,34 @@ Die Tokens stehen in `:root` und in `html[data-theme="dark"]` in `assets/css/sty
 - Hauptbutton in massivem Messing; sekundärer Button mit Kontur.
 - Nummerierte Abschnitte ("01 ·", "02 ·"…) mit CSS Counters, ohne HTML oder Übersetzungen anzufassen.
 - Profilfoto mit leichtem Warmfilter (`sepia`/`saturate`), per CSS angewendet.
-- Sehr dezentes Hintergrundleuchten (Messington) hinter den Abschnitten.
-- `favicon.png` (GN-Monogramm in Messing) und `og-image.png` in derselben Palette.
+- Dezentes Hintergrundleuchten hinter den Abschnitten und ein Tageslicht, das dem Scrollen folgt.
+- Trennlinien mit einem feinen Strich und einem Stern zwischen den Abschnitten.
+- Favicon (`favicon.svg` und `favicon.png`) und `og-image.png` mit dem Logo, in derselben Palette.
+
+## GVN-Logo "Lasso Dial V"
+
+Symbol in Messing, gezeichnet als **ein einziges Seil** (Datei `assets/img/logo.svg`):
+
+- **N:** der linke Schaft plus die Diagonale.
+- **V:** die Diagonale plus der nach oben und rechts "geworfene" Arm, wie der Arm von jemandem, der ein Lasso schleudert.
+- **G:** die große Schlinge, mit Balken und dem Knoten der Schlaufe. Sie ist zugleich das Zifferblatt eines Messinstruments.
+
+**Zweite Bedeutung:** Die Diagonale und der Arm bilden die Silhouette eines Wurzelzeichens (√) und erinnern an das
+Symbol für die Oberflächengüte in Zerspanungszeichnungen, ein Verweis auf die Messtechnik. Der Raum zwischen Arm und Balken
+ist ein echtes V, wie das eines Prismenblocks oder einer Visierkerbe. Es ist ein Anklang der Form, keine Kopie eines
+genormten Symbols.
+
+**Bekannte Schwächen:** Das N ist der schwächste Buchstabe (aus dem Kontext gerissen kann es als "NV" oder "IV" gelesen werden), und bei 16px
+wird das Ganze zu einem kompakten Symbol. Die Eintragung als Marke hängt von einer Ähnlichkeitsrecherche beim INPI ab, die nicht durchgeführt wurde.
+
+Erscheint in der Kopfzeile (mit Name und Berufsbezeichnung daneben), in der Fußzeile, im Favicon und im Bild für das Teilen.
+
+## Brandzeichen
+
+Jedes Projekt hat ein Zeichen im Stil von Rinder-Brandzeichen, nur mit CSS aufgebaut (Buchstabe in Rye mit einem Modifikator):
+**Rocking M** beim SENAI-Case (Bogen unten), **Lazy U** bei Ultralino (liegender Buchstabe) und **Bar B** beim Developer
+Black Box (Balken oben). Die Namen sind Ranch-Jargon und bleiben unübersetzt. Details zum Effekt unter
+[[DE-Effekte-und-Interaktionen]].
 
 ## Wie man die Identität ändert
 

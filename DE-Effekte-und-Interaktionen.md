@@ -19,6 +19,25 @@ Alle Effekte respektieren `prefers-reduced-motion` und wurden so konzipiert, das
   übersetzten Antworten.
 - **Touch-Feedback**: Workaround für `:active` und leichte Skalierungsverkleinerung bei Buttons und Karten.
 
+## Brandzeichen (`scroll-effects.js`)
+
+Wenn ein Zeichen (Projekte, Logo in Kopf- und Fußzeile) in den sichtbaren Bereich kommt, wird es mit GSAP "eingebrannt":
+
+1. Das Eisen schlägt ein: Das Zeichen beginnt vergrößert (1,5x) und setzt sich in weniger als 0,2 s mit einem kleinen Ruck.
+2. Das Zeichen entsteht weißglühend, mit starkem orangefarbenem Leuchten ringsum.
+3. Es kühlt in etwa 2 Sekunden zu Orange und dann zu Messing ab.
+4. Es hinterlässt einen Brandfleck auf der Karte, wie verbranntes Leder (im hellen Theme dezenter).
+5. Acht Funken steigen auf und verschwinden.
+
+Fährt man mit der Maus über das Zeichen, wiederholt sich das Einbrennen. Das Logo in der Kopfzeile brennt, sobald die Seite
+geöffnet wird. Mit `prefers-reduced-motion` erscheint das Zeichen ruhend.
+
+## Tageslicht (`daylight.js`)
+
+Eine feststehende Ebene hinter dem Inhalt zeichnet ein radiales Leuchten, das dem Scrollen folgt: Morgendämmerung oben (hell, links
+und unten), Mittag in der Mitte (hoch) und Abenddämmerung am Ende (Rost, rechts und unten). Die Intensität ist im hellen
+Theme geringer. Mit `prefers-reduced-motion` bleibt das Leuchten ruhig.
+
 ## Theme (`theme.js`)
 
 - Wechsel zwischen hell und dunkel mit kreisförmiger Animation ab dem Klick (View Transitions API), mit Fallback ohne Animation.

@@ -12,6 +12,8 @@
   GitHub overview.
 - Default theme: dark. Anyone who already chose a theme keeps their choice.
 - Skills: only technology that makes sense in the group and that the owner actually uses is added.
+- Logo: GVN "Lasso Dial V", chosen from several concepts; the project marks follow cattle brand jargon
+  (left untranslated).
 
 ## Timeline
 
@@ -24,6 +26,8 @@
 | Oct/2026 | Projects updated: SENAI points to `TCC` and Developer Black Box is added |
 | Oct/2026 | Black Box and Docker skills and removal of em dashes |
 | Oct/2026 | "Modern western" redesign (Ranch Noir), dark theme as default, new favicon and og-image |
+| Oct/2026 | Iron brand marks with fire branding, daylight, dividers with a star and the name in the header |
+| Oct/2026 | GVN "Lasso Dial V" logo in the header, footer, favicon and sharing image |
 | Oct/2026 | Git flow with protected `main` and `develop`; README, `PROJECT_STATUS.md`, graph and this wiki updated |
 
 ## Bugs already fixed (so they are not repeated)
@@ -37,6 +41,7 @@
 
 ## Known pending items
 
+- Prior-art search at INPI and a consultation with an industrial property agent before registering the logo.
 - Replace `assets/img/profile.jpg` with a more professional photo (layout already prepared, no code changes needed).
 - Review the Ultralino card as the robot evolves.
 - Confirm the graduation forecast (end of 2026) close to the date.

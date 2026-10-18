@@ -19,6 +19,25 @@ Todos los efectos respetan `prefers-reduced-motion` y fueron pensados para no en
   traducidas por `i18n`.
 - **Feedback táctil**: workaround de `:active` y leve reducción de escala en los botones y tarjetas.
 
+## Marcas de hierro (`scroll-effects.js`)
+
+Cuando una marca (proyectos, logo del encabezado y del pie de página) entra en pantalla, se "marca a fuego" con GSAP:
+
+1. El hierro golpea: la marca empieza ampliada (1,5x) y se asienta en menos de 0,2 s, con un pequeño tirón.
+2. La marca nace blanca incandescente, con un fuerte brillo naranja alrededor.
+3. Se enfría a naranja y luego a latón en unos 2 segundos.
+4. Deja una chamusquina en la tarjeta, como cuero quemado (más suave en el tema claro).
+5. Ocho brasas suben y desaparecen.
+
+Pasar el mouse sobre la marca repite el marcado. El logo del encabezado se quema apenas se abre la página. Con
+`prefers-reduced-motion` la marca aparece quieta.
+
+## Luz del día (`daylight.js`)
+
+Una capa fija detrás del contenido dibuja un brillo radial que acompaña el desplazamiento: amanecer arriba (claro, a la
+izquierda y abajo), mediodía en el medio (alto) y atardecer al final (óxido, a la derecha y abajo). La intensidad es
+menor en el tema claro. Con `prefers-reduced-motion` el brillo queda quieto.
+
 ## Tema (`theme.js`)
 
 - Cambio claro/oscuro con animación circular a partir del clic (View Transitions API), con respaldo sin animación.

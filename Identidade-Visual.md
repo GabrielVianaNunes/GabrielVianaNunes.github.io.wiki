@@ -43,8 +43,34 @@ Os tokens ficam em `:root` e em `html[data-theme="dark"]` no `assets/css/styles.
 - Botão principal em latão sólido; secundário com contorno.
 - Seções numeradas ("01 ·", "02 ·"…) com CSS counters, sem mexer no HTML nem nas traduções.
 - Foto de perfil com leve filtro quente (`sepia`/`saturate`) aplicado por CSS.
-- Brilho de fundo bem discreto (tom latão) atrás das seções.
-- `favicon.png` (monograma GN em latão) e `og-image.png` na mesma paleta.
+- Brilho de fundo discreto atrás das seções e uma luz do dia que acompanha a rolagem.
+- Divisores com um fio fino e uma estrela entre as seções.
+- Favicon (`favicon.svg` e `favicon.png`) e `og-image.png` com a logo, na mesma paleta.
+
+## Logo GVN "Lasso Dial V"
+
+Símbolo em latão desenhado como **uma corda só** (arquivo `assets/img/logo.svg`):
+
+- **N:** a haste esquerda mais a diagonal.
+- **V:** a diagonal mais o braço "lançado" para cima e para a direita, como o braço de quem arremessa um laço.
+- **G:** o laço grande, com a barra e o nó da honda. É também o mostrador de um instrumento.
+
+**Segundo significado:** a diagonal e o braço formam a silhueta de um sinal de raiz (√) e lembram o símbolo de
+acabamento de superfície dos desenhos de usinagem, uma referência à metrologia. O espaço entre o braço e a barra
+é um V de verdade, como o de um bloco em V ou o de uma mira. É uma ressonância de forma, não uma cópia de símbolo
+normalizado.
+
+**Fraquezas conhecidas:** o N é a letra mais fraca (fora de contexto pode ser lido como "NV" ou "IV") e em 16px o
+conjunto vira um símbolo compacto. O registro como marca depende de busca de anterioridade no INPI, que não foi feita.
+
+Aparece no cabeçalho (com o nome e o cargo ao lado), no rodapé, no favicon e na imagem de compartilhamento.
+
+## Marcas de ferro
+
+Cada projeto tem uma marca no estilo das marcas de gado, montada só com CSS (letra em Rye com um modificador):
+**Rocking M** no case do SENAI (arco embaixo), **Lazy U** no Ultralino (letra deitada) e **Bar B** no Developer
+Black Box (barra em cima). Os nomes são jargão de rancho e ficam sem tradução. Detalhes do efeito em
+[[Efeitos-e-Interacoes]].
 
 ## Como mudar a identidade
 

@@ -19,6 +19,25 @@ Todos os efeitos respeitam `prefers-reduced-motion` e foram pensados para não a
   traduzidas pelo `i18n`.
 - **Feedback de toque**: workaround de `:active` e leve redução de escala nos botões e cards.
 
+## Marcas de ferro (`scroll-effects.js`)
+
+Quando uma marca (projetos, logo do topo e do rodapé) entra na tela, ela é "marcada a fogo" com GSAP:
+
+1. O ferro bate: a marca começa ampliada (1,5x) e assenta em menos de 0,2 s, com um pequeno tranco.
+2. A marca nasce branca-incandescente, com brilho laranja forte ao redor.
+3. Esfria para laranja e depois para o latão em cerca de 2 segundos.
+4. Deixa uma chamuscada no card, como couro queimado (mais suave no tema claro).
+5. Oito brasas sobem e somem.
+
+Passar o mouse sobre a marca repete a marcação. O logo do topo queima assim que a página abre. Com
+`prefers-reduced-motion` a marca aparece parada.
+
+## Luz do dia (`daylight.js`)
+
+Uma camada fixa atrás do conteúdo desenha um brilho radial que acompanha a rolagem: amanhecer no topo (claro, à
+esquerda e embaixo), meio-dia no meio (alto) e entardecer no fim (ferrugem, à direita e embaixo). A intensidade é
+menor no tema claro. Com `prefers-reduced-motion` o brilho fica parado.
+
 ## Tema (`theme.js`)
 
 - Troca claro/escuro com animação circular a partir do clique (View Transitions API), com fallback sem animação.

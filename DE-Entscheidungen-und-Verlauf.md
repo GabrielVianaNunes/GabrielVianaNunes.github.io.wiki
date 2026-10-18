@@ -12,6 +12,8 @@
   GitHub-Übersicht kopiert.
 - Standard-Theme: dunkel. Wer bereits ein Theme gewählt hat, behält die Auswahl.
 - Fähigkeiten: Es wird nur Technologie aufgenommen, die in die Gruppe passt und die der Inhaber tatsächlich nutzt.
+- Logo: GVN "Lasso Dial V", aus mehreren Konzepten ausgewählt; die Zeichen der Projekte folgen dem Jargon der
+  Rinder-Brandzeichen (unübersetzt).
 
 ## Zeitleiste
 
@@ -24,6 +26,8 @@
 | Okt/2026 | Projekte aktualisiert: SENAI verweist auf `TCC` und Developer Black Box kommt hinzu |
 | Okt/2026 | Fähigkeiten für Black Box, Docker und Entfernung der Gedankenstriche |
 | Okt/2026 | Redesign "moderner Western" (Ranch Noir), dunkles Theme als Standard, neues Favicon und og-image |
+| Okt/2026 | Brandzeichen mit Einbrennen, Tageslicht, Trennlinien mit Stern und Name in der Kopfzeile |
+| Okt/2026 | GVN-Logo "Lasso Dial V" in Kopfzeile, Fußzeile, Favicon und Bild für das Teilen |
 | Okt/2026 | Git Flow mit geschützten Branches `main` und `develop`; README, `PROJECT_STATUS.md`, Graph und dieses Wiki aktualisiert |
 
 ## Bereits behobene Bugs (damit sie sich nicht wiederholen)
@@ -37,6 +41,7 @@
 
 ## Bekannte offene Punkte
 
+- Ähnlichkeitsrecherche beim INPI und Beratung durch einen Patent- und Markenanwalt, bevor das Logo eingetragen wird.
 - `assets/img/profile.jpg` durch ein professionelleres Foto ersetzen (Layout ist bereits vorbereitet, ohne Code anzufassen).
 - Die Karte von Ultralino überprüfen, wenn sich der Roboter weiterentwickelt.
 - Die voraussichtliche Abschlussprognose (Ende 2026) kurz vor dem Termin bestätigen.

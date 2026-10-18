@@ -10,7 +10,7 @@ immer "ernst sprechen": gepflegt, ohne Humor und ohne Elemente, die von der GitH
 
 ## Abschnitte der Seite
 
-1. **Hero**: Vorstellung, Handlungsaufforderungen (Projekte ansehen, Lebenslauf herunterladen, GitHub) und ein Mini-Terminal.
+1. **Hero**: hervorgehobener Name, Vorstellung, Handlungsaufforderungen (Projekte ansehen, Lebenslauf herunterladen, GitHub) und ein Mini-Terminal.
 2. **Über mich**: Vorstellungstext, Highlights und Foto.
 3. **Erfahrung**: Zeitleiste.
    - SENAI FATESG, Softwareentwicklung (2023 bis Ende 2026, voraussichtlich)
@@ -30,3 +30,4 @@ immer "ernst sprechen": gepflegt, ohne Humor und ohne Elemente, die von der GitH
 - Dunkles (Standard) und helles Theme, mit manuellem, gespeichertem Wechsel.
 - Responsive Navigation mit animiertem Menü auf Mobilgeräten.
 - Scroll- und Interaktionseffekte, die `prefers-reduced-motion` respektieren.
+- Kopfzeile mit dem GVN-Logo, dem Namen und der Berufsbezeichnung; Brandzeichen bei den Projekten (siehe [[DE-Visuelle-Identitaet]]).

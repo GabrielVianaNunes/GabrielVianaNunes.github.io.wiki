@@ -43,8 +43,33 @@ The tokens live in `:root` and in `html[data-theme="dark"]` in `assets/css/style
 - Primary button in solid brass; secondary button outlined.
 - Numbered sections ("01 ·", "02 ·"…) with CSS counters, without touching the HTML or the translations.
 - Profile photo with a slight warm filter (`sepia`/`saturate`) applied via CSS.
-- Very subtle background glow (brass tone) behind the sections.
-- `favicon.png` (GN monogram in brass) and `og-image.png` in the same palette.
+- Subtle background glow behind the sections and a daylight that follows the scroll.
+- Dividers with a thin line and a star between sections.
+- Favicon (`favicon.svg` and `favicon.png`) and `og-image.png` with the logo, in the same palette.
+
+## GVN logo "Lasso Dial V"
+
+Brass symbol drawn as **a single rope** (file `assets/img/logo.svg`):
+
+- **N:** the left stem plus the diagonal.
+- **V:** the diagonal plus the arm "thrown" up and to the right, like the arm of someone throwing a lasso.
+- **G:** the big loop, with the bar and the knot of the honda. It is also the dial of an instrument.
+
+**Second meaning:** the diagonal and the arm form the silhouette of a square root sign (√) and recall the surface
+finish symbol of machining drawings, a nod to metrology. The space between the arm and the bar is a real V, like
+that of a V-block or a gunsight. It is a resonance of form, not a copy of a standardized symbol.
+
+**Known weaknesses:** the N is the weakest letter (out of context it can be read as "NV" or "IV") and at 16px the
+whole becomes a compact symbol. Trademark registration depends on a prior-art search at INPI, which has not been done.
+
+It appears in the header (with the name and job title beside it), in the footer, in the favicon and in the sharing image.
+
+## Iron brand marks
+
+Each project has a mark in the style of cattle brands, built with CSS only (a letter in Rye with a modifier):
+**Rocking M** on the SENAI case (arc below), **Lazy U** on Ultralino (letter lying on its side) and **Bar B** on
+Developer Black Box (bar on top). The names are ranch jargon and are left untranslated. Details of the effect in
+[[EN-Effects-and-Interactions]].
 
 ## How to change the identity
 

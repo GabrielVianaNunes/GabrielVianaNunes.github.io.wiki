@@ -10,7 +10,7 @@ projects, experience and skills, in a professional way with a personality of its
 
 ## Page sections
 
-1. **Hero**: introduction, calls to action (view projects, download résumé, GitHub) and a mini terminal.
+1. **Hero**: name in the spotlight, introduction, calls to action (view projects, download résumé, GitHub) and a mini terminal.
 2. **About me**: introduction text, highlights and photo.
 3. **Experience**: timeline.
    - SENAI FATESG, Software Engineering (2023 to the end of 2026, expected)
@@ -30,3 +30,4 @@ projects, experience and skills, in a professional way with a personality of its
 - Dark (default) and light themes, with a persisted manual switch.
 - Responsive navigation with an animated menu on mobile.
 - Scroll and interaction effects that respect `prefers-reduced-motion`.
+- Header with the GVN logo, the name and the job title; iron brand marks on the projects (see [[EN-Visual-Identity]]).

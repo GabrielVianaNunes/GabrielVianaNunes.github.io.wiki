@@ -21,9 +21,10 @@ assets/
     i18n.js                PT/EN/DE/ES translations and language selector
     main.js                mobile menu and active link highlight
     scroll-effects.js      scroll effects (GSAP/ScrollTrigger)
+    daylight.js            daylight: background glow that follows the scroll
     interactive-effects.js magnetic buttons, Hero terminal, touch feedback
   cv/                      résumé in PDF
-  img/                     profile photo, favicon and Open Graph image
+  img/                     profile photo, logo, favicon (svg and png) and Open Graph image
 docs/superpowers/          specs and plans for each site overhaul
 graphify-out/              project knowledge graph
 ```
@@ -35,8 +36,9 @@ graphify-out/              project knowledge graph
 | `theme.js` | Applies `data-theme` on `<html>`, stores the choice in `site-theme`, animates the switch with View Transitions when available |
 | `i18n.js` | Dictionary of keys per language, applies `data-i18n`, detects the browser language, stores the choice in `site-lang` |
 | `main.js` | Opens and closes the mobile menu with animation and marks the link of the visible section |
-| `scroll-effects.js` | Progress bar, background parallax, reveal cascade, timeline drawing, card parallax |
+| `scroll-effects.js` | Progress bar, background parallax, reveal cascade, timeline drawing, card parallax, branding of the iron brand marks |
 | `interactive-effects.js` | Magnetic buttons, typing terminal in the Hero, `:active` workaround on touch |
+| `daylight.js` | Fixed layer with a radial glow that moves from dawn to dusk as you scroll |
 
 ## Project map
 

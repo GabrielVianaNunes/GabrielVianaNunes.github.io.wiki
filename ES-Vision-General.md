@@ -10,7 +10,7 @@ proyectos, experiencia y habilidades, de forma profesional y con personalidad pr
 
 ## Secciones de la página
 
-1. **Hero**: presentación, llamadas a la acción (ver proyectos, descargar currículum, GitHub) y una mini terminal.
+1. **Hero**: nombre destacado, presentación, llamadas a la acción (ver proyectos, descargar currículum, GitHub) y una mini terminal.
 2. **Sobre mí**: texto de presentación, destacados y foto.
 3. **Experiencia**: línea de tiempo.
    - SENAI FATESG, Ingeniería de Software (2023 hasta fines de 2026, previsión)
@@ -30,3 +30,4 @@ proyectos, experiencia y habilidades, de forma profesional y con personalidad pr
 - Tema oscuro (predeterminado) y claro, con cambio manual persistente.
 - Navegación responsiva con menú animado en móvil.
 - Efectos de desplazamiento e interacción que respetan `prefers-reduced-motion`.
+- Encabezado con el logo GVN, el nombre y el cargo; marcas de hierro en los proyectos (ver [[ES-Identidad-Visual]]).
