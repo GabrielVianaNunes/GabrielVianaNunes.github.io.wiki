@@ -1,3 +1,5 @@
+**Português** · [[EN-Home|English]] · [[DE-Home|Deutsch]] · [[ES-Home|Español]]
+
 # Estrutura e stack
 
 ## Tecnologias

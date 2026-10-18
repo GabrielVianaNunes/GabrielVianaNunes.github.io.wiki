@@ -1,3 +1,5 @@
+**Português** · [[EN-Home|English]] · [[DE-Home|Deutsch]] · [[ES-Home|Español]]
+
 # Deploy e publicação
 
 ## Como o site vai ao ar

@@ -1,12 +1,6 @@
-**Portfólio**
+**Idioma / Language / Sprache / Idioma**
 
-- [[Home]]
-- [[Visao-Geral]]
-- [[Estrutura-e-Stack]]
-- [[Identidade-Visual]]
-- [[Conteudo-e-Idiomas]]
-- [[Efeitos-e-Interacoes]]
-- [[Desenvolvimento-Local]]
-- [[Fluxo-de-Trabalho]]
-- [[Deploy-e-Publicacao]]
-- [[Decisoes-e-Historico]]
+- [[Home|Português]]
+- [[EN-Home|English]]
+- [[DE-Home|Deutsch]]
+- [[ES-Home|Español]]

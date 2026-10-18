@@ -1,3 +1,5 @@
+**Português** · [[EN-Home|English]] · [[DE-Home|Deutsch]] · [[ES-Home|Español]]
+
 # Portfólio de Gabriel Nunes
 
 Site pessoal de portfólio e currículo, no ar em **https://gabrielviananunes.github.io/**.

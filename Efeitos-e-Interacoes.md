@@ -1,3 +1,5 @@
+**Português** · [[EN-Home|English]] · [[DE-Home|Deutsch]] · [[ES-Home|Español]]
+
 # Efeitos e interações
 
 Todos os efeitos respeitam `prefers-reduced-motion` e foram pensados para não atrapalhar a leitura.
