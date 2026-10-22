@@ -16,7 +16,7 @@ projects, experience and skills, in a professional way with a personality of its
    - SENAI FATESG, Software Engineering (2023 to the end of 2026, expected)
    - FIEG, software engineering internship (Jun to Dec/2024)
    - SENAI ZEISS Center of Excellence in Metrology, web development and metrology (Jan to Sep/2025)
-   - ZEISS (Germany), full stack internship (Oct/2025 to Apr/2026)
+   - ZEISS (Germany), full stack internship (Oct/2025 to Mar/2026)
 4. **Technical skills**: Backend, Frontend, Database, Tools, Other competencies, Soft Skills and Languages.
 5. **Projects**:
    - Management System for a Metrology Laboratory (SENAI), featured, with a link to the `TCC` repo

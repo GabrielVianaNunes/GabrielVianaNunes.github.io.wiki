@@ -16,7 +16,7 @@ proyectos, experiencia y habilidades, de forma profesional y con personalidad pr
    - SENAI FATESG, Ingeniería de Software (2023 hasta fines de 2026, previsión)
    - FIEG, pasantía en ingeniería de software (jun a dic/2024)
    - SENAI ZEISS Centro de Excelencia en Metrología, desarrollo web y metrología (ene a sep/2025)
-   - ZEISS (Alemania), pasantía full stack (oct/2025 a abr/2026)
+   - ZEISS (Alemania), pasantía full stack (oct/2025 a mar/2026)
 4. **Competencias técnicas**: Backend, Frontend, Database, Tools, Other competencies, Soft Skills e Idiomas.
 5. **Proyectos**:
    - Sistema de Gestión para Laboratorio de Metrología (SENAI), destacado, con enlace al repo `TCC`

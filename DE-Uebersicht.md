@@ -16,7 +16,7 @@ immer "ernst sprechen": gepflegt, ohne Humor und ohne Elemente, die von der GitH
    - SENAI FATESG, Softwareentwicklung (2023 bis Ende 2026, voraussichtlich)
    - FIEG, Praktikum in der Softwareentwicklung (Jun-Dez/2024)
    - SENAI ZEISS Centro de Excelência em Metrologia, Webentwicklung und Messtechnik (Jan-Sep/2025)
-   - ZEISS (Deutschland), Full-Stack-Praktikum (Okt/2025-Apr/2026)
+   - ZEISS (Deutschland), Full-Stack-Praktikum (Okt/2025-Mär/2026)
 4. **Technische Kompetenzen**: Backend, Frontend, Database, Tools, Other competencies, Soft Skills und Sprachen.
 5. **Projekte**:
    - Managementsystem für Messtechnik-Labor (SENAI), hervorgehoben, mit Link zum Repo `TCC`
